@@ -1,15 +1,18 @@
 package by.edu.example.taskmanager.service;
 
+import java.util.List;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+
 import by.edu.example.taskmanager.exception.TaskNotFoundException;
 import by.edu.example.taskmanager.model.Task;
 import by.edu.example.taskmanager.model.TaskPriority;
 import by.edu.example.taskmanager.model.TaskStatus;
-import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Test;
-
-import java.util.List;
-
-import static org.junit.jupiter.api.Assertions.*;
 
 /** Модульные тесты логики задач без запуска Spring-контекста. */
 class TaskServiceTest {
@@ -29,6 +32,7 @@ class TaskServiceTest {
         assertEquals(TaskStatus.NEW, created.status());
         assertEquals(TaskPriority.NORMAL, created.priority());
         assertNotNull(created.createdAt());
+        org.junit.jupiter.api.Assertions.fail("Controlled failure for Jenkins lab");
     }
 
     @Test
