@@ -93,7 +93,7 @@ jobs:
             -p 127.0.0.1:18080:8080 task-manager-cicd:ci
 
       - name: Check application readiness
-        run: bash scripts/check-readiness.sh http://127.0.0.1:18080/api/tasks
+        run: bash scripts/check-readiness.sh http://127.0.0.1:18080/api/not-found-for-lab
 
       - name: Show container logs on failure
         if: failure()
