@@ -32,7 +32,7 @@ class TaskServiceTest {
         assertEquals(TaskStatus.NEW, created.status());
         assertEquals(TaskPriority.NORMAL, created.priority());
         assertNotNull(created.createdAt());
-        org.junit.jupiter.api.Assertions.fail("Controlled failure for Jenkins lab");
+       
     }
 
     @Test
